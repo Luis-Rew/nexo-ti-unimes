@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITIL 4 na prática: como organizar o suporte de TI sem burocracia | Blog Nexo TI</title>
+  <meta name="description" content="Incidente, problema, requisição, mudança: entenda os conceitos centrais do ITIL 4 e como aplicá-los mesmo em equipes pequenas.">
+  <meta name="author" content="Seu Nome">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="ITIL 4 na prática: como organizar o suporte de TI sem burocracia | Blog Nexo TI">
+  <meta property="og:description" content="Incidente, problema, requisição, mudança: entenda os conceitos centrais do ITIL 4 e como aplicá-los mesmo em equipes pequenas.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="theme-color" content="#0f1b2d">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Navegação principal">
+    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0f1b2d"/><path d="M11 29V11l18 18V11" fill="none" stroke="#e2552b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nexo TI<small>GESTÃO &amp; TECNOLOGIA</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <ul class="nav-links" id="menu"><li><a href="../index.html">Início</a></li><li><a href="../areas.html">Áreas de TI</a></li><li><a href="../sobre.html">Sobre</a></li><li><a href="../blog/index.html" aria-current="page">Blog</a></li><li><a href="../contato.html">Contato</a></li></ul>
+  </nav>
+</header>
+<main id="conteudo">
+
+<article>
+  <header class="container article-head">
+    <p class="breadcrumb"><a href="../index.html">Início</a> / <a href="index.html">Blog</a> / Governança</p>
+    <span class="tag">Governança</span>
+    <h1 style="margin-top:.8rem">ITIL 4 na prática: como organizar o suporte de TI sem burocracia</h1>
+    <p class="standfirst">Incidente, problema, requisição, mudança: entenda os conceitos centrais do ITIL 4 e como aplicá-los mesmo em equipes pequenas.</p>
+    <div class="article-meta"><span>Por Seu Nome</span><span>10 nov. 2026</span><span>7 min de leitura</span></div>
+  </header>
+  <div class="container"><div class="article-cover"><svg viewBox="0 0 1000 400" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Governança"><rect width="1000" height="400" fill="#127475"/><line x1="0" y1="0" x2="0" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="40" y1="0" x2="40" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="80" y1="0" x2="80" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="120" y1="0" x2="120" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="160" y1="0" x2="160" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="200" y1="0" x2="200" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="240" y1="0" x2="240" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="280" y1="0" x2="280" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="320" y1="0" x2="320" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="360" y1="0" x2="360" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="400" y1="0" x2="400" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="440" y1="0" x2="440" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="480" y1="0" x2="480" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="520" y1="0" x2="520" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="560" y1="0" x2="560" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="600" y1="0" x2="600" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="640" y1="0" x2="640" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="680" y1="0" x2="680" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="720" y1="0" x2="720" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="760" y1="0" x2="760" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="800" y1="0" x2="800" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="840" y1="0" x2="840" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="880" y1="0" x2="880" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="920" y1="0" x2="920" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="960" y1="0" x2="960" y2="400" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="0" x2="1000" y2="0" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="40" x2="1000" y2="40" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="80" x2="1000" y2="80" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="120" x2="1000" y2="120" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="160" x2="1000" y2="160" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="200" x2="1000" y2="200" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="240" x2="1000" y2="240" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="280" x2="1000" y2="280" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="320" x2="1000" y2="320" stroke="#0f1b2d" stroke-opacity=".08"/><line x1="0" y1="360" x2="1000" y2="360" stroke="#0f1b2d" stroke-opacity=".08"/><rect x="620" y="60" width="260" height="260" rx="30" fill="#f6f4ef" transform="rotate(12 750 190)"/><circle cx="700" cy="300" r="60" fill="#0f1b2d"/><text x="60" y="330" font-family="IBM Plex Mono, monospace" font-size="26" letter-spacing="4" fill="#0f1b2d" fill-opacity=".85">GOVERNANÇA</text></svg></div></div>
+  <div class="container article-layout">
+    <div class="prose">
+      
+<p>Quem já trabalhou em suporte conhece o cenário: pedidos chegando por WhatsApp, e-mail, corredor e telefone; o mesmo problema voltando toda semana; ninguém sabendo quantos chamados foram resolvidos no mês. O <strong>ITIL</strong> existe justamente para colocar ordem nisso.</p>
+
+<h2 id="o-que-e-o-itil">O que é o ITIL</h2>
+<p>O ITIL (<em>Information Technology Infrastructure Library</em>) é um conjunto de boas práticas para <strong>gerenciamento de serviços de TI</strong>. Ele não é um software nem uma norma obrigatória: é uma referência que a empresa adapta à sua realidade. A versão atual, o <strong>ITIL 4</strong>, foi lançada em 2019 e trouxe uma visão mais flexível, alinhada a métodos ágeis e DevOps.</p>
+<p>A ideia central do ITIL 4 é que a TI existe para <strong>cocriar valor</strong> junto com o negócio. Um chamado bem resolvido não é só “tarefa fechada”: é um vendedor que voltou a vender, um cliente que conseguiu ser atendido.</p>
+
+<h2 id="os-7-principios-orientadores">Os 7 princípios orientadores</h2>
+<p>Os princípios orientadores são recomendações que valem para qualquer decisão, de qualquer tamanho:</p>
+<ol>
+  <li><strong>Foco no valor</strong>: tudo o que a TI faz deve gerar valor para alguém.</li>
+  <li><strong>Comece onde você está</strong>: aproveite o que já funciona em vez de jogar tudo fora.</li>
+  <li><strong>Progrida iterativamente com feedback</strong>: melhore em pequenos passos e ajuste.</li>
+  <li><strong>Colabore e promova visibilidade</strong>: deixe trabalho e resultados visíveis para todos.</li>
+  <li><strong>Pense e trabalhe de forma holística</strong>: considere pessoas, processos, tecnologia e fornecedores juntos.</li>
+  <li><strong>Mantenha a simplicidade e a praticidade</strong>: elimine etapas que não agregam.</li>
+  <li><strong>Otimize e automatize</strong>: primeiro otimize o processo, depois automatize.</li>
+</ol>
+
+<h2 id="incidente-problema-requisicao-e-mudanca">Incidente, problema, requisição e mudança</h2>
+<p>Separar os tipos de demanda é o primeiro ganho prático do ITIL. Cada tipo tem um fluxo e uma prioridade diferentes:</p>
+<table>
+  <thead><tr><th>Tipo</th><th>O que é</th><th>Exemplo</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Incidente</strong></td><td>Interrupção ou queda de qualidade de um serviço. Objetivo: restaurar rápido.</td><td>“O sistema de vendas não abre.”</td></tr>
+    <tr><td><strong>Problema</strong></td><td>A causa (muitas vezes desconhecida) de um ou mais incidentes. Objetivo: eliminar a causa raiz.</td><td>O sistema trava toda segunda porque o disco do servidor enche.</td></tr>
+    <tr><td><strong>Requisição de serviço</strong></td><td>Pedido padrão, previsto e de baixo risco.</td><td>“Preciso de acesso à pasta do financeiro.”</td></tr>
+    <tr><td><strong>Mudança</strong></td><td>Adição, alteração ou remoção de algo que pode afetar os serviços.</td><td>Atualizar o sistema de vendas para uma nova versão.</td></tr>
+  </tbody>
+</table>
+<p>Na prática, um incidente bem tratado resolve o sintoma; um problema bem tratado faz o incidente <em>parar de voltar</em>.</p>
+
+<h2 id="priorizacao-impacto-x-urgencia">Priorização: impacto x urgência</h2>
+<p>Nem todo chamado é igual. O ITIL sugere definir a prioridade combinando o <strong>impacto</strong> (quantas pessoas ou quanto do negócio é afetado) com a <strong>urgência</strong> (quanto tempo dá para esperar). Uma matriz simples já resolve:</p>
+<table>
+  <thead><tr><th></th><th>Urgência alta</th><th>Urgência média</th><th>Urgência baixa</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Impacto alto</strong></td><td>P1 — Crítica</td><td>P2 — Alta</td><td>P3 — Média</td></tr>
+    <tr><td><strong>Impacto médio</strong></td><td>P2 — Alta</td><td>P3 — Média</td><td>P4 — Baixa</td></tr>
+    <tr><td><strong>Impacto baixo</strong></td><td>P3 — Média</td><td>P4 — Baixa</td><td>P5 — Planejada</td></tr>
+  </tbody>
+</table>
+<p>Cada prioridade recebe um prazo de resposta e solução, que vira parte do <strong>SLA</strong> (<em>Service Level Agreement</em>, ou acordo de nível de serviço) combinado com as áreas da empresa.</p>
+
+<h2 id="aplicando-em-uma-equipe-pequena">Aplicando em uma equipe pequena</h2>
+<p>Não é preciso implantar as 34 práticas do ITIL 4 de uma vez. Um roteiro enxuto para começar:</p>
+<ol>
+  <li><strong>Canal único de atendimento</strong>: todo pedido entra por um só lugar (ferramenta de help desk, formulário ou e-mail dedicado).</li>
+  <li><strong>Classificação</strong>: ao abrir o chamado, marque se é incidente ou requisição e defina a prioridade pela matriz.</li>
+  <li><strong>Base de conhecimento</strong>: documente a solução dos chamados repetidos. Isso reduz o tempo de atendimento e permite autoatendimento.</li>
+  <li><strong>Reunião de problemas</strong>: uma vez por mês, olhe os incidentes que mais se repetiram e ataque a causa raiz.</li>
+  <li><strong>Controle de mudanças</strong>: antes de atualizar um sistema importante, registre o que será feito, quando, quem aprova e como voltar atrás se der errado.</li>
+</ol>
+
+<div class="callout"><strong>Dica:</strong> comece medindo apenas três indicadores (quantidade de chamados, tempo médio de solução e percentual resolvido no prazo). Depois de dois ou três meses, você terá dados reais para mostrar evolução.</div>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>O ITIL 4 não é burocracia: usado com bom senso, ele transforma um suporte reativo e caótico em um serviço previsível, mensurável e que melhora continuamente. O segredo está no segundo princípio: <em>comece onde você está</em>.</p>
+
+      <nav class="post-nav" aria-label="Outros artigos"><a href="gestao-de-ti-estrategica.html"><small>← Anterior</small>Gestão de TI: o que é e por que ela virou assunto de diretoria</a><a class="next" href="lgpd-e-seguranca-da-informacao.html"><small>Próximo →</small>LGPD e segurança da informação: o básico que toda empresa precisa fazer</a></nav>
+    </div>
+    <aside><div class="aside-box"><h4>Neste artigo</h4><ol><li><a href="#o-que-e-o-itil">O que é o ITIL</a></li><li><a href="#os-7-principios-orientadores">Os 7 princípios orientadores</a></li><li><a href="#incidente-problema-requisicao-e-mudanca">Incidente, problema, requisição e mudança</a></li><li><a href="#priorizacao-impacto-x-urgencia">Priorização: impacto x urgência</a></li><li><a href="#aplicando-em-uma-equipe-pequena">Aplicando em uma equipe pequena</a></li><li><a href="#conclusao">Conclusão</a></li></ol>
+      <h4 style="margin-top:1.4rem">Precisa de ajuda?</h4><p style="margin:0 0 .8rem;color:var(--muted)">Fale com a nossa equipe sobre este tema.</p><a class="btn btn-primary" style="padding:.6rem 1rem;font-size:.9rem" href="../contato.html">Entrar em contato</a></div></aside>
+  </div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0f1b2d"/><path d="M11 29V11l18 18V11" fill="none" stroke="#e2552b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nexo TI</span></a>
+        <p>Consultoria em gestão e tecnologia da informação: infraestrutura, segurança, governança e dados para empresas que querem crescer com a TI a favor.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul><li><a href="../index.html">Início</a></li><li><a href="../areas.html">Áreas de TI</a></li><li><a href="../sobre.html">Sobre</a></li><li><a href="../blog/index.html">Blog</a></li><li><a href="../contato.html">Contato</a></li></ul>
+      </div>
+      <div>
+        <h4>No blog</h4>
+        <ul><li><a href="../blog/gestao-de-ti-estrategica.html">Gestão de TI estratégica</a></li><li><a href="../blog/itil-4-na-pratica.html">ITIL 4 na prática</a></li><li><a href="../blog/lgpd-e-seguranca-da-informacao.html">LGPD e segurança</a></li><li><a href="../blog/computacao-em-nuvem-iaas-paas-saas.html">Nuvem: IaaS, PaaS e SaaS</a></li></ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:contato@nexoti.com.br">contato@nexoti.com.br</a></li>
+          <li>(11) 3456-7890</li>
+          <li>Seg. a sex., 8h às 18h</li>
+          <li>São Paulo · SP</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Nexo TI · Projeto acadêmico — Laboratório GTI (Desenvolvimento de Website)</span>
+      <span>Desenvolvido por Seu Nome</span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" aria-label="Voltar ao topo">↑</button>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

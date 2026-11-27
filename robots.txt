@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luis-rew.github.io/nexo-ti-unimes/sitemap.xml
